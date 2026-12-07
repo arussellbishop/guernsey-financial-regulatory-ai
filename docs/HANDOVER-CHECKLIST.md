@@ -1,0 +1,2 @@
+# Handover gate (not yet passed)
+Before local Codex work: complete clean V24 outcome register; source version and legal review; run all Python tests; evaluate synthetic baselines and uncertainty; implement dashboard; record dependency compatibility and limitations. Local work: clone, verify Python and CPU, create isolated environment, install approved dependencies, run tests and OPA, reproduce experiments. Do not claim validated capability until results recorded. No credentials or private data in repo.
