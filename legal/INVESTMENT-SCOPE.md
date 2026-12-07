@@ -1,0 +1,6 @@
+# Guernsey investment supervision — source discovery
+Checked 2026-12-07 against https://www.gfsc.gg/industry-sectors/investment/ongoing-supervision-thematic-reviews/licensees and https://www.gfsc.gg/commission/legislation-and-guidance.
+Priority instruments: Protection of Investors (Bailiwick of Guernsey) Law 2020; Licensees (Conduct of Business) Rules and Guidance 2021; Licensees (Capital Adequacy) Rules and Guidance 2021. The GFSC licensees page identifies these rules for controlled investment business and identifies a conduct-rule disapplication for qualifying PIF-only managers. Do not generalise this exception; verify the operative instrument and licence conditions.
+Other sector candidates: Banking Supervision Law 2020; Lending, Credit and Finance Law 2022; fiduciary legislation 2020; insurance legislation 2002; Enforcement Powers Law 2020; Cyber Security Rules and Guidance 2021; Financial Crime Returns Rules 2026.
+For each instrument obtain current text, provision identifier, scope, exceptions, evidence, effective date and reviewer approval. No provision-level compliance rule is asserted here.
+Financial crime handbook index: https://www.gfsc.gg/commission/financial-crime/handbook-on-countering-financial-crime-AML/CFT/CPF lists edition 11 November 2026.
