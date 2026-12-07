@@ -1,0 +1,3 @@
+# International standards
+FATF recommendations: https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html — official page identifies June 2026 amendment; international AML/CFT/CPF standards implemented through local measures. Do not treat as directly binding on firms without local mapping.
+Candidate references requiring edition and applicability audit: IOSCO securities regulation principles; Basel banking standards; ISO/IEC 27001 and 42001; NIST AI RMF. No claim of certification or full clause coverage.
