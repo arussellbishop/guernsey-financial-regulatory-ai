@@ -1,0 +1,5 @@
+# IMC coverage register
+Official V24 landing page https://www.cfauk.org/learn/qualifications/investment-management-certificate confirms both units valid 1 Dec 2026–30 Nov 2027.
+Unit 1 tracked document https://www.cfauk.org/-/media/pdf-main/education/imc/imc-unit-1-syllabus-v23-to-v24-change-document.pdf confirms topics 1–6 and initial outcomes 1.1.1–1.2.7 (foundation notes). 1.3.1–1.3.2: UK dealing systems, settlement and instrument suitability — notes pending.
+Unit 2 provisional topic register (prior edition official sample): 7 quantitative methods; 8 microeconomics; 9 macroeconomics; 10 accounting; 11 equity; 12 fixed income; 13 derivatives; 14 alternatives/private markets; 15 portfolio management; 16 products; 17 performance. Verify against clean V24 PDF before marking coverage.
+No claim of complete numbered outcome mapping.
